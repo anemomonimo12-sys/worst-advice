@@ -6,8 +6,7 @@ Writes the entry line to /output/entry.txt (program/v1 contract).
 import os
 
 ENTRY = (
-    "'Always negotiate,' Dad said \u2014 I haggled at the funeral home "
-    "and got banned from my uncle's service."
+    "'Act confident,' my friend said, so I walked into the wrong wedding, gave a toast, and the bride's dad still texts me on Father's Day."
 )
 
 
