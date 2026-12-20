@@ -2,6 +2,8 @@
 
 import os
 
+# Confidence is a wonderful thing, right up until the toast starts.
+
 ENTRY = "'Act confident,' my friend said, so I toasted the wrong wedding; now I'm godfather to a baby whose parents I met that night."
 
 
